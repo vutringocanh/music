@@ -1,0 +1,7 @@
+{
+  "name": "Copy of SonicForge AI",
+  "description": "Professional Web Audio Editor with Gemini AI-powered mastering presets. Upload, process, and export audio directly in your browser.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
